@@ -1,0 +1,6 @@
+202 2 13 5 5 Delivered_At_Suburbs
+203 3 14 4 0 Warehouse_Hub
+123 1 23 4 0 Warehouse_Hub
+123 1 234 4 4 Delivered_At_West
+234 2 23 4 4 Delivered_At_West
+201 1 12 4 4 Delivered_At_West
